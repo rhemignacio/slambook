@@ -1,9 +1,10 @@
 import { SlamPage } from "@/components/slam/SlamPage";
 
-interface Props {
-  params: { username: string };
+interface PageProps {
+  params: Promise<{ username: string }>;
 }
 
-export default function UserSlamPage({ params }: Props) {
-  return <SlamPage username={params.username} />;
+export default async function Page({ params }: PageProps) {
+  const { username } = await params;
+  return <SlamPage username={username} />;
 }

@@ -1,0 +1,20 @@
+{
+  "name": "slambook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slambook - A Philippine-first social network inspired by the classic slam book",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm -r lint",
+    "db:generate": "pnpm --filter database generate",
+    "db:push": "pnpm --filter database push",
+    "db:studio": "pnpm --filter database studio"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
